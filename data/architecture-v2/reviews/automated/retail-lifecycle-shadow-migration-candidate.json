@@ -5,10 +5,10 @@
   "releaseEpoch": "retail-lifecycle-shadow-2026-07-21-inputs-9bbd5004205e",
   "asOf": "2026-07-21T12:12:18.070Z",
   "sourceBindings": {
-    "publicProjectionSha256": "5ce822636cf15e509b9404b7bcdd9b02f8f0efdbd253ea65216f937cd48b028f",
-    "publicProjectionSemanticSha256": "c9a0be36056c5240146bbc3417ebb7327291d089927cde9910c0e76f146630c6",
-    "officialMarketLifecycleSha256": "e38414eb9cde0d8328339e7499df5af0dd22a33d019b531c0af2151b634a6387",
-    "officialMarketLifecycleSemanticSha256": "373a99e91f6861f3999e2a0af8dd16f13869861e1311019565828dc7318e0834",
+    "publicProjectionSha256": "7d67e749f8f421d9745f706d24415bd4e4a65e27c9d565af75e7541ef86ce5af",
+    "publicProjectionSemanticSha256": "225699403a18ae96715e4e1043e8d43f56ea5a357814b501369400c5bc59df4b",
+    "officialMarketLifecycleSha256": "3d293ac87a8b4ad1c90ce189be0d4096d8c2910a12033800dbf883e3524e3b94",
+    "officialMarketLifecycleSemanticSha256": "1582c39de5d1ab3e6bc50515e146fea2d0a0ca34402302eefbb37bb8fe2531c3",
     "retailerLedgerSha256": "24051b205e3998974e1dad23b860818568d35603b04b8ce9121a825b82a99cff",
     "sourcePolicySha256": "5e5adc2c16232906c412f93431fb363b4cfe97a10f097abb0d2ebcefdf6ed125",
     "releasePolicySha256": "1941c9a79a6640afc3357699ce8eb1078f7aea8d8cf57770fda97e30f0426241",
@@ -502977,6 +502977,6 @@
     "unresolvedLegacyCurrentIds": [],
     "unsafeRemovedLegacyCurrentIds": []
   },
-  "shadowId": "retail_lifecycle_shadow_a9633f57fb50a2efc3d48491",
-  "semanticSha256": "a9633f57fb50a2efc3d48491395a4a04df30d04c5a10a2163c73749e342d838d"
+  "shadowId": "retail_lifecycle_shadow_25dcee229c3a43310a7cc6bc",
+  "semanticSha256": "25dcee229c3a43310a7cc6bcb0e8d5a63b6bc2555d5c9d8f928aeccb32866722"
 }
