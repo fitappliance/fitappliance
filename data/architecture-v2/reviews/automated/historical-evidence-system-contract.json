@@ -1179,8 +1179,8 @@
       ],
       "schemaVersion": 3,
       "generatedAt": null,
-      "contentSha256": "c9a0be36056c5240146bbc3417ebb7327291d089927cde9910c0e76f146630c6",
-      "semanticSha256": "c9a0be36056c5240146bbc3417ebb7327291d089927cde9910c0e76f146630c6",
+      "contentSha256": "eef66ccf062559ff45be83975b129eb8f665f8d802d3c75a8eaedd35515e7814",
+      "semanticSha256": "eef66ccf062559ff45be83975b129eb8f665f8d802d3c75a8eaedd35515e7814",
       "declaredSemanticSha256": null,
       "sourceBindings": [
         {
@@ -1288,15 +1288,15 @@
       ],
       "schemaVersion": 1,
       "generatedAt": null,
-      "contentSha256": "3adb67d2a994d252f3c5b9b42d7808d496822ba74a1f5761592ee63e6b06bc71",
-      "semanticSha256": "373a99e91f6861f3999e2a0af8dd16f13869861e1311019565828dc7318e0834",
-      "declaredSemanticSha256": "373a99e91f6861f3999e2a0af8dd16f13869861e1311019565828dc7318e0834",
+      "contentSha256": "3300b4bdc791be368afadae0252ae49fabf8b370e0148407c389ba230615c164",
+      "semanticSha256": "d5c322c1bc17469fd9cfbc05ca30b8b9a7b11e3ca41bdcb686941cc373e42e8c",
+      "declaredSemanticSha256": "d5c322c1bc17469fd9cfbc05ca30b8b9a7b11e3ca41bdcb686941cc373e42e8c",
       "sourceBindings": [
         {
           "sourceStageId": "candidate-publication-base",
           "digestKind": "content",
-          "declaredSha256": "c9a0be36056c5240146bbc3417ebb7327291d089927cde9910c0e76f146630c6",
-          "resolvedSha256": "c9a0be36056c5240146bbc3417ebb7327291d089927cde9910c0e76f146630c6"
+          "declaredSha256": "eef66ccf062559ff45be83975b129eb8f665f8d802d3c75a8eaedd35515e7814",
+          "resolvedSha256": "eef66ccf062559ff45be83975b129eb8f665f8d802d3c75a8eaedd35515e7814"
         },
         {
           "sourceStageId": "lifecycle-reduction",
@@ -1412,21 +1412,21 @@
       ],
       "schemaVersion": 2,
       "generatedAt": null,
-      "contentSha256": "077fe1bf0c095fdbbe181bbe347c09df2b5ac09d231959684ff04a53127c10ee",
-      "semanticSha256": "a9633f57fb50a2efc3d48491395a4a04df30d04c5a10a2163c73749e342d838d",
-      "declaredSemanticSha256": "a9633f57fb50a2efc3d48491395a4a04df30d04c5a10a2163c73749e342d838d",
+      "contentSha256": "e5e6b336266d6ac8076eddb5a5c3102be6e2433118e4a143a0b8631ab8206954",
+      "semanticSha256": "182c4431f333be31613a19e47e7b0906db4ef200197cbc1b0263fb055971bb23",
+      "declaredSemanticSha256": "182c4431f333be31613a19e47e7b0906db4ef200197cbc1b0263fb055971bb23",
       "sourceBindings": [
         {
           "sourceStageId": "candidate-official-market",
           "digestKind": "semantic",
-          "declaredSha256": "373a99e91f6861f3999e2a0af8dd16f13869861e1311019565828dc7318e0834",
-          "resolvedSha256": "373a99e91f6861f3999e2a0af8dd16f13869861e1311019565828dc7318e0834"
+          "declaredSha256": "d5c322c1bc17469fd9cfbc05ca30b8b9a7b11e3ca41bdcb686941cc373e42e8c",
+          "resolvedSha256": "d5c322c1bc17469fd9cfbc05ca30b8b9a7b11e3ca41bdcb686941cc373e42e8c"
         },
         {
           "sourceStageId": "candidate-publication-base",
           "digestKind": "content",
-          "declaredSha256": "c9a0be36056c5240146bbc3417ebb7327291d089927cde9910c0e76f146630c6",
-          "resolvedSha256": "c9a0be36056c5240146bbc3417ebb7327291d089927cde9910c0e76f146630c6"
+          "declaredSha256": "eef66ccf062559ff45be83975b129eb8f665f8d802d3c75a8eaedd35515e7814",
+          "resolvedSha256": "eef66ccf062559ff45be83975b129eb8f665f8d802d3c75a8eaedd35515e7814"
         },
         {
           "sourceStageId": "retailer-observations",
@@ -1473,21 +1473,21 @@
       ],
       "schemaVersion": 3,
       "generatedAt": null,
-      "contentSha256": "7f6a60f0c1e5e26ef21af1942448da2771efad8c0bc9714dff2e9d4a981b3594",
-      "semanticSha256": "7f6a60f0c1e5e26ef21af1942448da2771efad8c0bc9714dff2e9d4a981b3594",
+      "contentSha256": "1a06135155a7b5e13cb9b55099b83d5d2868af761c9557be888b464e19fd27c3",
+      "semanticSha256": "1a06135155a7b5e13cb9b55099b83d5d2868af761c9557be888b464e19fd27c3",
       "declaredSemanticSha256": null,
       "sourceBindings": [
         {
           "sourceStageId": "candidate-lifecycle-shadow",
           "digestKind": "semantic",
-          "declaredSha256": "a9633f57fb50a2efc3d48491395a4a04df30d04c5a10a2163c73749e342d838d",
-          "resolvedSha256": "a9633f57fb50a2efc3d48491395a4a04df30d04c5a10a2163c73749e342d838d"
+          "declaredSha256": "182c4431f333be31613a19e47e7b0906db4ef200197cbc1b0263fb055971bb23",
+          "resolvedSha256": "182c4431f333be31613a19e47e7b0906db4ef200197cbc1b0263fb055971bb23"
         },
         {
           "sourceStageId": "candidate-publication-base",
           "digestKind": "content",
-          "declaredSha256": "c9a0be36056c5240146bbc3417ebb7327291d089927cde9910c0e76f146630c6",
-          "resolvedSha256": "c9a0be36056c5240146bbc3417ebb7327291d089927cde9910c0e76f146630c6"
+          "declaredSha256": "eef66ccf062559ff45be83975b129eb8f665f8d802d3c75a8eaedd35515e7814",
+          "resolvedSha256": "eef66ccf062559ff45be83975b129eb8f665f8d802d3c75a8eaedd35515e7814"
         }
       ],
       "releaseDependencies": [
@@ -1536,8 +1536,8 @@
         {
           "sourceStageId": "candidate-current-publication",
           "digestKind": "content",
-          "declaredSha256": "7f6a60f0c1e5e26ef21af1942448da2771efad8c0bc9714dff2e9d4a981b3594",
-          "resolvedSha256": "7f6a60f0c1e5e26ef21af1942448da2771efad8c0bc9714dff2e9d4a981b3594"
+          "declaredSha256": "1a06135155a7b5e13cb9b55099b83d5d2868af761c9557be888b464e19fd27c3",
+          "resolvedSha256": "1a06135155a7b5e13cb9b55099b83d5d2868af761c9557be888b464e19fd27c3"
         },
         {
           "sourceStageId": "official-registry-snapshots",
@@ -1642,15 +1642,15 @@
       "consumers": [],
       "schemaVersion": 3,
       "generatedAt": null,
-      "contentSha256": "0b58dfe6ceadef9b3632906e51856e01c4b5d2c26ec812a433e0ddb7f069a3e7",
-      "semanticSha256": "147a5db41abc2dedda872eb8600797a6d16c4ef2749bac1fbf7cef2cb6472624",
-      "declaredSemanticSha256": "147a5db41abc2dedda872eb8600797a6d16c4ef2749bac1fbf7cef2cb6472624",
+      "contentSha256": "6cb41ddd864336f92a2ada1745b6e2ffc28efbb76e72131cdebcdfc5466bef7b",
+      "semanticSha256": "c7533b6a184376424b2a1784e5898dff95fe3fc13fb789aa68d75b7201c417f8",
+      "declaredSemanticSha256": "c7533b6a184376424b2a1784e5898dff95fe3fc13fb789aa68d75b7201c417f8",
       "sourceBindings": [
         {
           "sourceStageId": "candidate-lifecycle-shadow",
           "digestKind": "semantic",
-          "declaredSha256": "a9633f57fb50a2efc3d48491395a4a04df30d04c5a10a2163c73749e342d838d",
-          "resolvedSha256": "a9633f57fb50a2efc3d48491395a4a04df30d04c5a10a2163c73749e342d838d"
+          "declaredSha256": "182c4431f333be31613a19e47e7b0906db4ef200197cbc1b0263fb055971bb23",
+          "resolvedSha256": "182c4431f333be31613a19e47e7b0906db4ef200197cbc1b0263fb055971bb23"
         },
         {
           "sourceStageId": "retailer-identity-migration",
@@ -1696,15 +1696,15 @@
       "consumers": [],
       "schemaVersion": 1,
       "generatedAt": "2026-07-21T12:12:18.070Z",
-      "contentSha256": "8c9a1cd4586c84b674a05f962ac9a9d62299d85f63f9145d189f920f4d1eaf51",
-      "semanticSha256": "40e107c7532fb0893a2eb25ad29f5ef9740ac6b75a90ec153429b454fb0fc374",
-      "declaredSemanticSha256": "40e107c7532fb0893a2eb25ad29f5ef9740ac6b75a90ec153429b454fb0fc374",
+      "contentSha256": "35819543a04d66e383af5dc0bb6f63730bf4f1a21e38f5a838cff8b1173bf823",
+      "semanticSha256": "708422673827430a603f879765736c9fce7c26332c605a77b2ded23be3fc5fe3",
+      "declaredSemanticSha256": "708422673827430a603f879765736c9fce7c26332c605a77b2ded23be3fc5fe3",
       "sourceBindings": [
         {
           "sourceStageId": "candidate-current-publication",
           "digestKind": "content",
-          "declaredSha256": "7f6a60f0c1e5e26ef21af1942448da2771efad8c0bc9714dff2e9d4a981b3594",
-          "resolvedSha256": "7f6a60f0c1e5e26ef21af1942448da2771efad8c0bc9714dff2e9d4a981b3594"
+          "declaredSha256": "1a06135155a7b5e13cb9b55099b83d5d2868af761c9557be888b464e19fd27c3",
+          "resolvedSha256": "1a06135155a7b5e13cb9b55099b83d5d2868af761c9557be888b464e19fd27c3"
         },
         {
           "sourceStageId": "candidate-lifecycle-reduction",
@@ -1715,14 +1715,14 @@
         {
           "sourceStageId": "candidate-lifecycle-shadow",
           "digestKind": "semantic",
-          "declaredSha256": "a9633f57fb50a2efc3d48491395a4a04df30d04c5a10a2163c73749e342d838d",
-          "resolvedSha256": "a9633f57fb50a2efc3d48491395a4a04df30d04c5a10a2163c73749e342d838d"
+          "declaredSha256": "182c4431f333be31613a19e47e7b0906db4ef200197cbc1b0263fb055971bb23",
+          "resolvedSha256": "182c4431f333be31613a19e47e7b0906db4ef200197cbc1b0263fb055971bb23"
         },
         {
           "sourceStageId": "candidate-publication-base",
           "digestKind": "content",
-          "declaredSha256": "c9a0be36056c5240146bbc3417ebb7327291d089927cde9910c0e76f146630c6",
-          "resolvedSha256": "c9a0be36056c5240146bbc3417ebb7327291d089927cde9910c0e76f146630c6"
+          "declaredSha256": "eef66ccf062559ff45be83975b129eb8f665f8d802d3c75a8eaedd35515e7814",
+          "resolvedSha256": "eef66ccf062559ff45be83975b129eb8f665f8d802d3c75a8eaedd35515e7814"
         },
         {
           "sourceStageId": "current-publication",
@@ -2804,7 +2804,7 @@
     "lifecycleRefreshCanaryProducts": 0,
     "lifecycleRefreshPolicyReviewedProducts": 0,
     "lifecycleRefreshPolicyBlockedProducts": 0,
-    "candidateReleaseId": "retail_lifecycle_release_40e107c7532fb0893a2eb25a",
+    "candidateReleaseId": "retail_lifecycle_release_708422673827430a603f8797",
     "candidateReleaseEpoch": "retail-lifecycle-shadow-2026-07-21-inputs-9bbd5004205e",
     "candidateReleaseAuthorizationStatus": "READY_FOR_CUTOVER",
     "candidateExpectedLegacyCurrentProducts": 1384,
@@ -2840,6 +2840,6 @@
     "cohortKey": "historical_cohort_2f922ef1fca58313bc6ea201",
     "checkpointCount": 43
   },
-  "contractId": "historical_evidence_system_ed03d22e9a2ae26ceb727af9",
-  "semanticContractSha256": "ed03d22e9a2ae26ceb727af9d3799dbc5bac0755a680ed6ad43ef3e078ef4c09"
+  "contractId": "historical_evidence_system_b301f1cd64232914ec87c919",
+  "semanticContractSha256": "b301f1cd64232914ec87c919977060fbeb6e02e163ce4c4cd64c7e63164c8415"
 }
