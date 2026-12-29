@@ -7,16 +7,16 @@
   "sourceBindings": {
     "baselinePublicProjectionSha256": "50a85830929e5298a1f484b0ea3367d7480a3ddb91247bf16d7bd93eab6e33b1",
     "baselinePublicProjectionSemanticSha256": "67e67191ab26f38be436c2600a0346833e546297b323799b813d646208a31c9e",
-    "candidateBaseProjectionSha256": "5ce822636cf15e509b9404b7bcdd9b02f8f0efdbd253ea65216f937cd48b028f",
-    "candidateBaseProjectionSemanticSha256": "c9a0be36056c5240146bbc3417ebb7327291d089927cde9910c0e76f146630c6",
-    "finalCandidateProjectionSha256": "890def556d805d5740097ed56245bbdb775dbed7adaf73fcc9acdf6cad6d6de7",
-    "finalCandidateProjectionSemanticSha256": "7f6a60f0c1e5e26ef21af1942448da2771efad8c0bc9714dff2e9d4a981b3594",
+    "candidateBaseProjectionSha256": "e9fec9142b1bff93bdf1be4398ca11619f2f9e395e30814fc84faeff7ed6f483",
+    "candidateBaseProjectionSemanticSha256": "c44952f3f0024a787b8ecb8b97d4e6cefa6e26f38254cd026adc486c589241a7",
+    "finalCandidateProjectionSha256": "463908de02899ffdcac2d8a95b0ee1d7068edfb80b829557a2c52876388461f2",
+    "finalCandidateProjectionSemanticSha256": "50e6009aa4b3a8d0a0b51e6807c5b524b2c07f08c0c1d79c1093a2c2042ee3e9",
     "identityMigrationSha256": "5528e4843539638a37d68db5329f5c85ddb95d006dbabc85dda9242d5984a751",
     "identityMigrationSemanticSha256": "834f0021c83facefd7b341f49a6d181fecaf70128be7514c373ba0e3e4354946",
-    "candidateShadowSha256": "03e3fd14e6aa859ab62b24ab61fbb5832eb62c0753b5245be473a71eafb16cfe",
-    "candidateShadowSemanticSha256": "a9633f57fb50a2efc3d48491395a4a04df30d04c5a10a2163c73749e342d838d",
-    "officialMarketLifecycleSha256": "e38414eb9cde0d8328339e7499df5af0dd22a33d019b531c0af2151b634a6387",
-    "officialMarketLifecycleSemanticSha256": "373a99e91f6861f3999e2a0af8dd16f13869861e1311019565828dc7318e0834",
+    "candidateShadowSha256": "1a7af5ae5557b7f35ff7c561c0d7f1e8cc65cbcc53222137ec385361a0059853",
+    "candidateShadowSemanticSha256": "5e222936ae1a52d542f5b0b15fc8324a86399c2c51e2e725ede150ec239401a2",
+    "officialMarketLifecycleSha256": "4ecf4242c96efb38b1060cefad1f7f687011e22d2a64e09715b24277cad6231c",
+    "officialMarketLifecycleSemanticSha256": "fe943f4f50c2052044d95526859f3432111d2e2e544b6c5af679f9f506173d0f",
     "historicalReferenceCandidateSha256": "bc71b7af5bd3e68ce388ab7897df726cfae8980dc84db961eac531270aabd882",
     "historicalReferenceCandidateSemanticSha256": "d61db5788481496186d97f5af5101c65f6014eb7af134bef5acb111a61f8ef13",
     "releasePolicySha256": "1941c9a79a6640afc3357699ce8eb1078f7aea8d8cf57770fda97e30f0426241"
@@ -1453,6 +1453,6 @@
     "status": "PROVEN_BYTE_IDENTICAL",
     "restoredBaselineSha256": "50a85830929e5298a1f484b0ea3367d7480a3ddb91247bf16d7bd93eab6e33b1"
   },
-  "releaseCandidateId": "retail_lifecycle_release_40e107c7532fb0893a2eb25a",
-  "semanticSha256": "40e107c7532fb0893a2eb25ad29f5ef9740ac6b75a90ec153429b454fb0fc374"
+  "releaseCandidateId": "retail_lifecycle_release_99c32f8535e87db61ec8093d",
+  "semanticSha256": "99c32f8535e87db61ec8093de0126e42986f6cab2531161c86d1dfe93c7ee821"
 }
